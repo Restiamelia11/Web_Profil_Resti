@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Semantik - Resti Amelia</title>
+    <meta name="description" content="Website profil semantik Resti Amelia, memuat identitas, pendidikan, keahlian, dan pengalaman organisasi.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Schema.org JSON-LD (Web Semantik) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "#resti-amelia",
+          "name": "Resti Amelia",
+          "image": "Resti.jpeg",
+          "identifier": "F1G123058",
+          "email": "mailto:restiamelialadongi@gmail.com",
+          "url": "https://resti-amelia.github.io/web-profil",
+          "sameAs": [
+            "https://github.com/restiamelia"
+          ],
+          "jobTitle": "Mahasiswa Ilmu Komputer",
+          "alumniOf": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Universitas Halu Oleo"
+            },
+            {
+              "@type": "EducationalOrganization",
+              "name": "SMA N 1 Kolaka Timur"
+            },
+            {
+              "@type": "EducationalOrganization",
+              "name": "MTs Mujahidin Trimuliya"
+            },
+            {
+              "@type": "EducationalOrganization",
+              "name": "SDN 2 Onembute"
+            }
+          ],
+          "memberOf": {
+            "@type": "Organization",
+            "name": "Himpunan Mahasiswa Program Studi Ilmu Komputer (HMPS)"
+          },
+          "knowsAbout": [
+            { "@type": "DefinedTerm", "name": "Bola Voli" },
+            { "@type": "DefinedTerm", "name": "Bulutangkis" },
+            { "@type": "DefinedTerm", "name": "Renang" },
+            { "@type": "DefinedTerm", "name": "Tenis Meja" }
+          ],
+          "subjectOf": {
+            "@type": "Project",
+            "name": "Proyek Profil Web Semantik",
+            "description": "Tugas Ujian Akhir Semester mata kuliah Semantik Web menggunakan HTML, CSS, JS, dan JSON-LD."
+          }
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "@id": "#uho-main",
+          "name": "Universitas Halu Oleo",
+          "url": "https://uho.ac.id",
+          "subjectOf": {
+            "@type": "Project",
+            "name": "Proyek Profil Web Semantik"
+          },
+          "event": {
+            "@type": "Event",
+            "name": "Program Kerja HMPS Ilmu Komputer",
+            "description": "Kegiatan organisasi kemahasiswaan Program Studi Ilmu Komputer Universitas Halu Oleo.",
+            "startDate": "2025-09-01",
+            "endDate": "2026-06-30",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "location": {
+              "@type": "Place",
+              "name": "Universitas Halu Oleo",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Kendari",
+                "addressCountry": "Indonesia"
+              }
+            }
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="nav-logo">R.A.</a>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#pendidikan">Pendidikan</a></li>
+            <li><a href="#skill">Keahlian</a></li>
+            <li><a href="#organisasi">Organisasi</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Section 1: Identitas Diri (Hero) -->
+        <section id="home" class="hero section-reveal">
+            <div class="hero-content">
+                <span class="greeting">Halo, perkenalkan saya</span>
+                <h1 class="name">Resti Amelia</h1>
+                <h2 class="role">Mahasiswa Ilmu Komputer</h2>
+                <div class="bio">
+                    <p style="margin-bottom: 5px;"><strong>NIM:</strong> F1G123058</p>
+                    <p style="margin-bottom: 5px;"><strong>Program Studi:</strong> Ilmu Komputer</p>
+                    <p style="margin-bottom: 5px;"><strong>Universitas:</strong> Universitas Halu Oleo</p>
+                    <p style="margin-top: 15px;">Seorang mahasiswa yang bersemangat mempelajari pengembangan web, khususnya teknologi <i>Semantic Web</i>. Memiliki hobi di bidang olahraga dan aktif berorganisasi di kampus.</p>
+                </div>
+                <div class="hero-actions">
+                    <a href="#pendidikan" class="btn btn-primary">Lihat Profil</a>
+                    <a href="mailto:restiamelialadongi@gmail.com" class="btn btn-secondary">Hubungi Saya</a>
+                </div>
+                
+                <div style="margin-top: 25px; display: flex; gap: 15px;">
+                    <a href="https://github.com/restiamelia" target="_blank" style="color: var(--text-muted); text-decoration: none; font-size: 0.95rem; display: flex; align-items: center; gap: 8px;">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg> GitHub
+                    </a>
+                </div>
+            </div>
+          <div class="hero-image">
+    <div class="image-wrapper" id="foto-profil-container">
+        <img src="./Resti.jpeg" alt="Foto Profil Resti Amelia">
+    </div>
+</div>
+        </section>
+
+        <!-- Section 2: Riwayat Pendidikan -->
+        <section id="pendidikan" class="education section-reveal">
+            <div class="section-header">
+                <h2>Riwayat Pendidikan</h2>
+                <div class="line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Universitas Halu Oleo</h3>
+                        <span class="timeline-date">Sekarang</span>
+                        <h4>S1 Ilmu Komputer</h4>
+                        <p>Sedang menempuh pendidikan sarjana dengan fokus pada rekayasa perangkat lunak dan teknologi web.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>SMA N 1 Kolaka Timur</h3>
+                        <span class="timeline-date">Lulus</span>
+                        <h4>Sekolah Menengah Atas</h4>
+                        <p>Menyelesaikan pendidikan tingkat menengah atas.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>MTs Mujahidin Trimuliya</h3>
+                        <span class="timeline-date">Lulus</span>
+                        <h4>Sekolah Menengah Pertama</h4>
+                        <p>Menyelesaikan pendidikan tingkat menengah pertama.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>SDN 2 Onembute</h3>
+                        <span class="timeline-date">Lulus</span>
+                        <h4>Sekolah Dasar</h4>
+                        <p>Menyelesaikan pendidikan dasar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Daftar Skill -->
+        <section id="skill" class="skills section-reveal">
+            <div class="section-header">
+                <h2>Daftar Keahlian & Minat</h2>
+                <div class="line"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Skill Card 1 -->
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">🏐</div>
+                    <h3>Bola Voli</h3>
+                    <p>Aktif bermain dan menguasai teknik dasar olahraga bola voli.</p>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">🏸</div>
+                    <h3>Bulutangkis</h3>
+                    <p>Memiliki kelincahan dan kemampuan yang baik dalam bermain bulutangkis.</p>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">🏊‍♀️</div>
+                    <h3>Renang</h3>
+                    <p>Mampu berenang dan menguasai beberapa gaya renang.</p>
+                </div>
+                <!-- Skill Card 4 -->
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">🏓</div>
+                    <h3>Tenis Meja</h3>
+                    <p>Gemar bermain tenis meja dengan akurasi dan refleks yang tangkas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Keterlibatan Organisasi -->
+        <section id="organisasi" class="organization section-reveal">
+            <div class="section-header">
+                <h2>Pengalaman Organisasi</h2>
+                <div class="line"></div>
+            </div>
+            <div class="org-container">
+                <div class="org-card glass-card">
+                    <div class="org-header">
+                        <h3>Himpunan Mahasiswa Program Studi Ilmu Komputer (HMPS)</h3>
+                        <span class="org-date">Sekarang</span>
+                    </div>
+                    <h4 class="org-role">Sekretaris Umum</h4>
+                    <p>Bertanggung jawab atas kegiatan administrasi, persuratan, dan memastikan kelancaran kegiatan operasional dalam himpunan mahasiswa tingkat program studi.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Resti Amelia (F1G123058). Dibangun untuk Tugas Ujian Akhir Semester Semantik Web.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
